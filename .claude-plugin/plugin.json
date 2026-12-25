@@ -1,0 +1,21 @@
+{
+  "name": "agent-skills",
+  "version": "1.0.0",
+  "description": "Six skills that let an AI coding agent use five small open tools for you: project memory, an outside security check, a clean GitHub copy, a local release pipeline and a secure app review. Each skill pins its tool to a release and asks before anything that changes or publishes.",
+  "author": {
+    "name": "Brian Martey"
+  },
+  "homepage": "https://github.com/bmartey/agent-skills",
+  "repository": "https://github.com/bmartey/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "memory",
+    "security",
+    "tls",
+    "github",
+    "release",
+    "ci-cd",
+    "owasp"
+  ]
+}

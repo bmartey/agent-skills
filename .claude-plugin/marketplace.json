@@ -1,0 +1,17 @@
+{
+  "name": "agent-skills",
+  "description": "Agent skills for project memory, security checks, clean GitHub copies, local releases and secure app reviews.",
+  "owner": {
+    "name": "Brian Martey"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "source": "./",
+      "description": "Six skills: memory-load, memory-save, external-security-check, clean-github-copy, release-pipeline and secure-app-review.",
+      "version": "1.0.0",
+      "category": "development",
+      "homepage": "https://github.com/bmartey/agent-skills"
+    }
+  ]
+}
