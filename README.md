@@ -1,6 +1,6 @@
 # Agent skills
 
-[![Tests](../../actions/workflows/tests.yml/badge.svg?branch=main)](../../actions/workflows/tests.yml)
+[![Tests](https://github.com/bmartey/agent-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/bmartey/agent-skills/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/bmartey/agent-skills/badge)](https://scorecard.dev/viewer/?uri=github.com/bmartey/agent-skills)
 
 Six skills that let an AI coding agent use five small open tools for you: a project memory, an outside security check, a clean GitHub copy, a local release pipeline and a secure app review.
 
@@ -71,6 +71,18 @@ With Claude Code you can also run `claude plugin validate .`.
 ## Updating
 
 When one of the tools gets a new release, its skill's version is updated and this repository gets a new release too. Update with `/plugin marketplace update agent-skills`, or copy the folders again.
+
+## Related tools
+
+More small open tools by the same author:
+
+- [AI Memory Starter Kit](https://github.com/bmartey/ai-memory-starter-kit): a memory for your AI coding assistant that lasts between chats
+- [External Security Check](https://github.com/bmartey/external-security-check): a read-only outside check of a live website
+- [Local Release Pipeline](https://github.com/bmartey/local-release-pipeline): CI, staging and release for small web apps, from your own computer
+- [Clean GitHub Copy](https://github.com/bmartey/clean-github-copy): publish a clean, general copy of a private project
+- [Secure App Starter](https://github.com/bmartey/secure-app-starter): security standards, an app checklist and passkey sign-in
+- [SSL Converter](https://github.com/bmartey/ssl-converter): convert certificates and keys between formats
+- [Domain Search](https://github.com/bmartey/domain-search): find your hostnames and watch their certificates and uptime
 
 ## Contributing and security
 
