@@ -1,6 +1,6 @@
 ---
 name: external-security-check
-description: "Run a quick, read-only outside check of a live website or IP the person owns or is authorised to check: TLS and certificates, post-quantum key exchange, security headers and cookies, security.txt, WordPress exposure, and SPF, DMARC, DKIM, CAA, DNSSEC and MTA-STS. Reports confirmed findings first, with where each fix is made. Use when the person asks to check their site's security from outside, check headers, TLS or email DNS, or sends ESC with a domain. Never logs in or tests lockout."
+description: "Use this skill for ANY request to check a live website, domain or IP from outside, even a small one: security headers, CSP, cookies, HTTPS or TLS, the certificate or its expiry, post-quantum key exchange, security.txt, WordPress exposure, or e-mail DNS (SPF, DMARC, DKIM, CAA, DNSSEC, MTA-STS). Also when the person sends ESC with a domain. It runs the External Security Check script, which checks all of these together, instead of fetching headers by hand, and first confirms the person manages the site. Read-only: never logs in or tests lockout."
 ---
 
 # External security check

@@ -5,7 +5,7 @@ description: "Check a web app against the Secure App Starter (security standards
 
 # Secure app review
 
-This skill uses [Secure App Starter](https://github.com/bmartey/secure-app-starter) **v1.0.0**: the specification files, not code you install.
+This skill uses [Secure App Starter](https://github.com/bmartey/secure-app-starter) **v1.0.1**: the specification files, not code you install.
 
 | Folder | What it says |
 |---|---|
@@ -18,7 +18,7 @@ This skill uses [Secure App Starter](https://github.com/bmartey/secure-app-start
 Find the folder (ask the person). If there is none, show this command and ask before running it:
 
 ```
-git clone --branch v1.0.0 --depth 1 https://github.com/bmartey/secure-app-starter.git <folder>
+git clone --branch v1.0.1 --depth 1 https://github.com/bmartey/secure-app-starter.git <folder>
 ```
 
 Read the starter's `AGENTS.md` first. It treats these files as the specification: [MUST] and [CORE] apply to every app; [SHOULD] and [STD] apply when the app has that feature, or need a stated reason to leave out.

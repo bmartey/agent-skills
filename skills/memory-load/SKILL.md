@@ -1,6 +1,6 @@
 ---
 name: memory-load
-description: "Load the person's saved project memory at the start of a chat, from a persistent-memory folder made by the AI Memory Starter Kit (plain Markdown notes). Reads the rules card and only the notes the task needs. Use when the person says load memory, where did we leave off, sends PM, or starts work on a project they keep notes for. If they have no memory folder yet, offers to set one up."
+description: "Load project notes from a persistent-memory folder made by the AI Memory Starter Kit (plain Markdown: START.md, projects.md, one file per project), reading the rules card and only the notes the task needs; or set such a folder up if the person has none. Use when the person asks to load memory, load my notes, where did we leave off, or to set up the memory kit. If the person already has their own memory skill, either may answer."
 ---
 
 # Load project memory

@@ -17,7 +17,7 @@ They work in Claude Code, and in any agent that reads `SKILL.md` folders or `AGE
 | `external-security-check` | [External Security Check](https://github.com/bmartey/external-security-check) v1.0.0 | Checks a live site you manage from outside: TLS, certificates, headers, cookies and e-mail DNS. Gives you a findings table and where each fix is made. | Checking a site, unless you said you manage it. It never logs in or tests lockout |
 | `clean-github-copy` | [Clean GitHub Copy](https://github.com/bmartey/clean-github-copy) v1.0.0 | Makes a general copy of a private project, with private names and secrets checked out, then waits for your review. | Writing settings, allowing a finding, approving and uploading. It never makes a repository public |
 | `release-pipeline` | [Local Release Pipeline](https://github.com/bmartey/local-release-pipeline) v1.0.0 | Runs CI (tests, scanners, build), stages the app, and builds the release bundle and checklist. | Staging, and every release to live. It never connects to your server |
-| `secure-app-review` | [Secure App Starter](https://github.com/bmartey/secure-app-starter) v1.0.0 | Writes a gap report of your app against the security standards and app template, or a secure plan for a new app. | Any change to your app |
+| `secure-app-review` | [Secure App Starter](https://github.com/bmartey/secure-app-starter) v1.0.1 | Writes a gap report of your app against the security standards and app template, or a secure plan for a new app. | Any change to your app |
 
 ## Install
 
