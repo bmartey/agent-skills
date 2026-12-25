@@ -10,7 +10,8 @@ This skill uses [External Security Check](https://github.com/bmartey/external-se
 ## 1. Confirm the target
 
 - Ask for the domain or IP if it was not given.
-- **Only check sites the person owns or manages, or has written permission to check.** If that is not clear, ask: "Do you manage this site, or have permission to check it?" If not, stop.
+- **Only check sites the person owns or manages, or has written permission to check.** Unless they have already said so in this chat, ask: "Do you manage this site, or have permission to check it?"
+- **Wait for a clear yes before running anything.** A reply with only the domain is not a yes: ask again. If the answer is no, or unclear, stop.
 - Check one target at a time. Never scan ranges or lists of other people's sites.
 
 ## 2. Get the tool
@@ -55,7 +56,7 @@ If neither works, say what to install and stop.
 
 ## How to report
 
-1. **Confirmed findings** (`[ISSUE]` lines) in a table, most serious first: what it is, why it matters, the fix, and **where the fix is made** (the site's admin panel, the web server or proxy, the hosting panel, or DNS).
+1. **Confirmed findings** (`[ISSUE]` lines) in a table, most serious first, one row per finding (merge lines that are the same problem): what it is, why it matters, the fix, and **where the fix is made** (the site's admin panel, the web server or proxy, the hosting panel, or DNS).
 2. **Things to test or decide** (`[CHECK]` lines), with what the person should do for each.
 3. Leave out `[OK]` lines unless asked, and mention `[INFO]` only if it matters.
 4. After fixes, run it again and report what is fixed, what is still open, and anything new.
